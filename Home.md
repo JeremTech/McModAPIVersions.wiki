@@ -1,2 +1,2 @@
-## Welcome to the McModAPIVersions wiki!
+Welcome to the McModAPIVersions wiki!
 
