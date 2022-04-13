@@ -19,7 +19,7 @@ This function takes one parameter : the Minecraft version targetted.
 
 #### Code sample
 ```CSharp
-String latestVersion = McForge.GetAvailableVersions("1.16.2");
+String latestVersion = McForge.GetLatestVersion("1.16.2");
 ```
 
 This can throw two exceptions :
